@@ -10,6 +10,12 @@ Após o levantamento da questão "**Tratamento da água em propiedades públicas
 
 Todo este procedimento também ocorria em residencias comuns, fazendo com que frequentemente os moradores deixassem de fazer a limpeza apropiada em suas caixas d'água (_recomendada pelos especialistas para ser feita de 6 em 6 meses_).
 
+## A Revolução do Toruga
+
+A Solução para este problema encontrada pelo grupo foi a criação do projeto Toruga, que traria praticidade para essas pessoas. 
+
+> Com apenas um clique no celular, será possível ter os dados sobre os principais indacadores de IQA (Índice de Qualidade da Água) em tempo real, de qualquer lugar que esteja situado o usuário. Isso garantirá agilidade e menos trabalho para todos! 
+
 
 
 
