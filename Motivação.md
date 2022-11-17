@@ -5,6 +5,7 @@
 ## O Problema:
 
 Após o levantamento da questão "Tratamento da água em propiedades públicas e privadas" pelo grupo, verificamos que em grande parte dos casos, a caixa que mantinha a água a ser usada pelo estabelecimento encontrava-se em lugares de difícil acesso, o que tornava o trabalho do profissional responsável fatigoso.
-> Imagine ter que 
+
+> Imagine ter que subir no topo do prédio, analisar a qualidade da água para identificar quais produtos serão necessários de acordo com os índices de medição, descer até uma loja para comprá-los e após tudo isso, retornar para o alto do estabelecimento, onde se encontra a caixa d'água.
 
 
