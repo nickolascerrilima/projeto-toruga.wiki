@@ -2,7 +2,7 @@
 
    O Toruga está aos poucos saindo do papel e tomando a forma que esperávamos para os próximos anos do projeto. Nossos objetivos principais sempre foram impactar no mercado atual, trazendo um produto inovador, que agradaria e facilitaria a vida de muitos indivíduos. A Toruga veio para auxiliar a população a identificar se a água está sendo devidamente tratada, mostrando índices intuitivos para melhor entendimento de todos. Seja para uso profissional ou doméstico, nós buscamos trazer uma qualidade de vida superior para os nossos clientes.
 
-## O Problema:
+## O Problema
 
 Após o levantamento da questão "**Tratamento da água em propiedades públicas e privadas**" pelo grupo, verificamos que em grande parte dos casos, a caixa que mantinha a água a ser usada pelo estabelecimento, encontrava-se em lugares de difícil acesso (_normalmente na cobertura da propiedade_) o que tornava o trabalho do profissional responsável fatigoso.
 
