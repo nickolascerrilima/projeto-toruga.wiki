@@ -12,7 +12,7 @@ Todo este procedimento também ocorria em residencias comuns, fazendo com que fr
 
 ## A Revolução do Toruga
 
-A Solução para este problema encontrada pelo grupo foi a criação do projeto Toruga, que traria praticidade para essas pessoas. 
+A Solução para este problema encontrada pelo grupo foi a criação do dispositivo Toruga, que traria praticidade para essas pessoas. 
 
 > Com apenas um clique no celular, será possível ter os dados sobre os principais indacadores de IQA (_Índice de Qualidade da Água_) em tempo real, de qualquer lugar que esteja situado o usuário. Isso garantirá agilidade e menos trabalho para todos! 
 
