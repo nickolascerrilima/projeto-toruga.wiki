@@ -1,0 +1,1 @@
+foto 80x80 da logo
